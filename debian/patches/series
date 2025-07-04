@@ -18,4 +18,3 @@
 0020-mke2fs-fix-a-misindentation-in-the-man-page.patch
 0021-libext2fs-fix-a-extent-tree-corruption-bug-in-ext2fs.patch
 0022-libext2fs-fix-integer-overflow-in-ext2fs_punch-when-.patch
-POLICORP-remove-ext-automount-block.patch
