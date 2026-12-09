@@ -1,8 +1,8 @@
-e2fsprogs (1.47.Policorp-1) unstable; urgency=medium
+e2fsprogs (1.47.Policorp-3) unstable; urgency=medium
 
   * removed ext automount block
 
- -- Edson Juliano Drosdeck <edson@policorp.com.br>  Thu, 03 Jul 2025 11:37:45 +0000
+ -- Edson Juliano Drosdeck <edson@policorp.com.br>  Wed, 09 Dec 2026 17:58:39 +0000
 
 e2fsprogs (1.47.2-3) unstable; urgency=medium
 
